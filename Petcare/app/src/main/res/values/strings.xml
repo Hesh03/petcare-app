@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">QuickBus</string>
+
+    <!-- Home Screen -->
+    <string name="welcome_message">Find Your Perfect Journey</string>
+    <string name="book_now">Book Now</string>
+    <string name="my_bookings">My Bookings</string>
+
+    <!-- Search Screen -->
+    <string name="from_city">From City</string>
+    <string name="to_city">To City</string>
+    <string name="departure_date">Departure Date</string>
+    <string name="search_buses">Search Buses</string>
+
+    <!-- Bus List -->
+    <string name="available_buses">Available Buses</string>
+    <string name="select_seat">Select Seat</string>
+    <string name="book_ticket">Book Ticket</string>
+
+    <!-- Seat Selection -->
+    <string name="seat_selection">Choose Your Seat</string>
+    <string name="available">Available</string>
+    <string name="booked">Booked</string>
+    <string name="selected">Selected</string>
+
+    <!-- Booking Confirmation -->
+    <string name="booking_confirmed">Booking Confirmed!</string>
+    <string name="ticket_details">Ticket Details</string>
+    <string name="download_ticket">Download Ticket</string>
+
+    <!-- ADD THESE NEW STRINGS -->
+    <string name="back_button">Back</string>
+    <string name="colombo">Colombo</string>
+    <string name="direction_arrow">Direction arrow</string>
+    <string name="kandy">Kandy</string>
+    <string name="express_bus_service">Express Bus Service</string>
+    <string name="bus_amenities">AC • Wi-Fi • Reclining Seats</string>
+    <string name="price_1500">LKR 1,500</string>
+    <string name="time_schedule">06:00 AM → 09:30 AM</string>
+
+</resources>
